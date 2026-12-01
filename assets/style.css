@@ -321,7 +321,9 @@ input[type="submit"] {
 		flex-direction: column;
 
 	}
-
+	.header .name {
+		font-size: 22px;
+	}
 	.picture {
 		width: 50%;
 	}
@@ -386,7 +388,11 @@ input[type="submit"] {
 @media all and (max-width: 650px) {
 	.header {
 		flex-direction: column;
-		padding-inline: 0;
+		padding-inline: 16px;
+	}
+
+	.header .name {
+		font-size: 20px;
 	}
 
 	.header .nav,

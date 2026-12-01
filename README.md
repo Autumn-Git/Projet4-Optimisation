@@ -19,7 +19,7 @@ Site vitrine de **Nina Carducci, photographe à Bordeaux**, débogué et optimis
 | --- | --- | --- |
 | Performances | 68 | 97 |
 | Accessibilité | 68 | 100 |
-| Bonnes pratiques | 100 | 96 |
+| Bonnes pratiques | 100 | 100 |
 | SEO | 73 | 100 |
 
 ## Principales modifications
@@ -85,4 +85,4 @@ Lighthouse, WAVE, validateurs W3C (HTML et CSS), test des résultats enrichis de
 
 ## Auteur
 
-[Ton nom] – Projet réalisé dans le cadre de la formation Développeur Web d'OpenClassrooms.
+Duchant Mayline – Projet réalisé dans le cadre de la formation Développeur Web d'OpenClassrooms.
