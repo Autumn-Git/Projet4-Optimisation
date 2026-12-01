@@ -122,7 +122,6 @@ $(".gallery").hide();
       }
     },
 
-    /* loghtBox et navigation entre les images */
     openLightBox(element, lightboxId) {
       $(`#${lightboxId}`)
         .find(".lightboxImage")
