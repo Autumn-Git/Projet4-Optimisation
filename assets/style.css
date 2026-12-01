@@ -256,7 +256,10 @@ input[type="submit"] {
 	background-color: #BEB45A;
 	padding: .5em 1em
 }
-
+span.carousel-control-next-icon {
+    background-color: black;
+	border-radius: 20px;
+}
 @media all and (max-width: 1180px) {
 	.picture {
 		flex : 2;
@@ -366,4 +369,3 @@ input[type="submit"] {
 		width: 80%;
 	}
 }
-

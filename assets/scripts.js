@@ -13,3 +13,5 @@ $(document).ready(function() {
         tagsPosition: 'top'
     });
 });
+
+// lance la gallery et ses reglages
